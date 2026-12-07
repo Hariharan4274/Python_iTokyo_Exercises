@@ -1,52 +1,44 @@
-"""
-Day 2-->Qn5
+# File: d02_gy3.py - Day 02 Game YOU DO Q3: Display the goal square
+# Program starts here
 
-This Program print Game Title followed by Slogan and
+# Store game title, goal square, and starting positions
+game_title = "Snakes and Ladders"
+GOAL_SQUARE = 100
+player_position = 0
+computer_position = 0
 
-Read the first player and Second player name and confirm both names
-
-Initially set the position of Player and Computer as 0
-
-Read both player and computer die value from 1 to 6 and confirm both values
-
-Print the setup and roll summary
-
-Print the matchup line
-
-Print the starting position of the player and computer
-
-Print the goal square
-
-"""
-#Program Starts
-
-game_title="""Snakes and Ladders
-Two players race to square 100"""
+# Print opening lines
 print(game_title)
-first_player_name=input("Enter the First Player: ")
-second_player_name=input("Enter the Second Player: ")
-print("First Player: ",first_player_name)
-print("Second Player: ",second_player_name)
-player_position=0
-player_die_value=int(input("Enter player die[1-6]: "))
-print("Player roll: ",player_die_value)
-computer_position=0
-computer_die_value=int(input("Enter computer die[1-6]: "))
-print("Computer roll: ",computer_die_value)
-print("")
-print("Setup and rolls")
-print("First Player: ",first_player_name)
-print("Second Player: ",second_player_name)
-print("Player roll: ",player_die_value)
-print("Computer roll: ",computer_die_value)
-matchup_line="Matchup: "+first_player_name +" vs "+second_player_name
-print("")
-print(matchup_line)
-print("")
-print("Starting positions")
-print(first_player_name,": ",player_position)
-print(second_player_name,": ",computer_position)
-Goal_Square=100
-print("Goal square: ",Goal_Square)
+print("Two players race to square 100")
 
-#Program Ends   
+# Read and display both player names
+first_player_name = input("Enter the First Player: ")
+second_player_name = input("Enter the Second Player: ")
+print("First Player:", first_player_name)
+print("Second Player:", second_player_name)
+
+# Read and display both die values
+player_die_value = int(input("Enter player die [1-6]: "))
+print("Player roll:", player_die_value)
+
+computer_die_value = int(input("Enter computer die [1-6]: "))
+print("Computer roll:", computer_die_value)
+
+# Print setup and roll summary
+print("Setup and rolls")
+print("First Player:", first_player_name)
+print("Second Player:", second_player_name)
+print("Player roll:", player_die_value)
+print("Computer roll:", computer_die_value)
+
+# Display the matchup and starting positions
+matchup_line = first_player_name + " vs " + second_player_name
+print("Matchup:", matchup_line)
+print("Starting positions")
+print(f"{first_player_name}: {player_position}")
+print(f"{second_player_name}: {computer_position}")
+
+# Display the goal square
+print("Goal square:", GOAL_SQUARE)
+
+# Program ends here
