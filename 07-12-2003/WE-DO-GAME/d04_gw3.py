@@ -26,7 +26,7 @@ else:
     print(header_line)
     print(border_line)
 
-    # Draw interior rows (30 total - 4 border/header rows = 26 rows)
+    # Draw interior rows
     for row in range(total_height - 4):
         print(empty_line)
 
