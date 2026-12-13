@@ -1,10 +1,13 @@
-t1=()
-t2=(1,2,3,4,5)
-t3=('Economics', 87, 'Accountancy', 89.6)
-t4=(1,2,3,4,5,(10,20))
-t5=(10,20,30,[40,50])
-print(t1)
-print(t2)
-print(t3)
-print(t4)
-print(t5)
+
+t1 = ()
+t2 = (1, 2, 3, 4, 5)
+t3 = ("Economics", 87, "Accountancy", 89.6)
+t4 = (1, 2, 3, 4, 5, (10, 20))
+t5 = (10, 20, 30, [40, 50])
+
+print("Empty Tuple:", t1)
+print("Integer Tuple:", t2)
+print("Mixed Tuple:", t3)
+print("Nested Tuple:", t4)
+print("Tuple with List:", t5)
+
