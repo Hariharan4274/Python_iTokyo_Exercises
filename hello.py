@@ -1,17 +1,30 @@
-for i in range(1,11):
-    print(i, end=" ")
-print()
-for i in range(2,11,2):
-    print(i, end=" ")
-print()
-for i in range(10,0,-1):
-    print(i, end=" ")
-print()
-for i in range(10,0,-2):
-    print(i, end=" ")
-print()
-for i in range(1,11):
-   print(i, end=" ") if i % 2 == 0 else print("", end="")
-print()
-for i in range(1,101):
-  print(i, end=" ") if i % 5 != 0 else print("", end="")
+# list1 = [1,2,3,4,5,7]
+# try:
+#     a=int(input("Enter first number: "))
+#     b=int(input("Enter second number: "))
+#     result = a/b
+#     print(list1[92])
+# except ValueError:
+#     print("Enter the correct value")
+# except ZeroDivisionError:
+#     print("You have entered second argument as 0")
+# except IndexError:
+#     print("Index to access the element is out of range")
+# else:
+#     print("No exception are encountered")
+# finally:
+#     print("Executed during the exception and not during the exception")
+
+filehandle = open('Input.txt',  'r')
+writeMode = open('Output3.txt', 'w')
+
+try:
+  lines = filehandle.read()
+  print(lines)
+  writeMode.write(lines)
+except:
+  print("Exception")
+finally:
+  print('Complete the execution')
+  filehandle.close()
+  writeMode.close()
